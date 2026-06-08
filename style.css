@@ -1,0 +1,91 @@
+/* Tira margens padrão e deixa a fonte mais bonita */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Centraliza a calculadora no meio da tela */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #1e1e2f;
+}
+
+/* A caixa da calculadora */
+.calculadora {
+    background-color: #2b2b3c;
+    padding: 20px;
+    border-radius: 16px;
+    width: 320px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* O visor (onde aparecem os números) */
+.visor {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    font-size: 40px;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    /* Não deixa o texto "vazar" para fora do visor */
+    overflow: hidden;
+    word-wrap: break-word;
+}
+
+/* Organiza os botões em uma grade de 4 colunas */
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Estilo padrão dos botões */
+.botao {
+    background-color: #3c3c50;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Efeito quando passa o mouse por cima */
+.botao:hover {
+    background-color: #50506a;
+}
+
+/* Botões de operação (+, −, ×, ÷, %) */
+.operador {
+    background-color: #ff9500;
+}
+
+.operador:hover {
+    background-color: #ffaa33;
+}
+
+/* Botões de função (C e ←) */
+.funcao {
+    background-color: #5a5a72;
+}
+
+/* O botão 0 ocupa o espaço de duas colunas */
+.zero {
+    grid-column: span 2;
+}
+
+/* O botão de igual (=) */
+.igual {
+    background-color: #2ecc71;
+}
+
+.igual:hover {
+    background-color: #45d685;
+}

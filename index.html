@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Caixa principal da calculadora -->
+    <div class="calculadora">
+
+        <!-- Visor onde aparecem os números -->
+        <div class="visor" id="visor">0</div>
+
+        <!-- Botões da calculadora -->
+        <div class="botoes">
+
+            <!-- Primeira linha -->
+            <button class="botao funcao" onclick="limpar()">C</button>
+            <button class="botao funcao" onclick="apagar()">←</button>
+            <button class="botao operador" onclick="digitar('%')">%</button>
+            <button class="botao operador" onclick="digitar('/')">÷</button>
+
+            <!-- Segunda linha -->
+            <button class="botao" onclick="digitar('7')">7</button>
+            <button class="botao" onclick="digitar('8')">8</button>
+            <button class="botao" onclick="digitar('9')">9</button>
+            <button class="botao operador" onclick="digitar('*')">×</button>
+
+            <!-- Terceira linha -->
+            <button class="botao" onclick="digitar('4')">4</button>
+            <button class="botao" onclick="digitar('5')">5</button>
+            <button class="botao" onclick="digitar('6')">6</button>
+            <button class="botao operador" onclick="digitar('-')">−</button>
+
+            <!-- Quarta linha -->
+            <button class="botao" onclick="digitar('1')">1</button>
+            <button class="botao" onclick="digitar('2')">2</button>
+            <button class="botao" onclick="digitar('3')">3</button>
+            <button class="botao operador" onclick="digitar('+')">+</button>
+
+            <!-- Quinta linha -->
+            <button class="botao zero" onclick="digitar('0')">0</button>
+            <button class="botao" onclick="digitar('.')">,</button>
+            <button class="botao igual" onclick="calcular()">=</button>
+
+        </div>
+    </div>
+
+    <!-- Aqui ligamos o arquivo JavaScript que faz a calculadora funcionar -->
+    <!-- DICA PARA O PROFESSOR: remova a linha abaixo para os alunos criarem o script.js -->
+    <script src="script.js"></script>
+
+</body>
+</html>
